@@ -1,5 +1,5 @@
 void main() {
-    File file = new File("<Path to input>");
+    File file = new File("");
     try(Scanner sc = new Scanner(file)){
         Map<Integer, Integer> counter = new HashMap<>();
         while(sc.hasNextLine()){
@@ -12,6 +12,10 @@ void main() {
             }
         }
         int result;
+        /*
+        Part 1 of the challenge requires it to be in descending order
+        and Part 2 in ascending so for part 2 you can just remove reversed
+         */
         result = counter.entrySet()
                 .stream()
                 .sorted(Map.Entry.<Integer, Integer>comparingByValue().reversed())
