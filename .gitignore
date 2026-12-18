@@ -11,4 +11,4 @@ target/
 .DS_Store
 
 # Advent of Code inputs
-/input/
+**/input/
