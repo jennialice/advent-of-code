@@ -1,0 +1,14 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Java
+out/
+*.class
+target/
+
+# macOS
+.DS_Store
+
+# Advent of Code inputs
+/input/
